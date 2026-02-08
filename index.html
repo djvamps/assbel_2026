@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta property="og:type" content="ASSBEL">
+<meta property="og:url" content="https://www.assbel.netlify.app/">
+<meta property="og:title" content="Joyas y accesorios para hombres">
+<meta property="og:description" content="Joyas y accesorios para hombre y mujer que desean llevar su propio look, marcando la diferencia.">
+<meta property="og:image" content="https://www.assbel.netlify.app/images/assbel_redes2026.jpg">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSBEL | Joyería & Accesorios Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --dorado: #d4af37;
+            --dorado-luz: #f9e498;
+            --negro: #0a0a0a;
+            --gris-lujo: #161616;
+            --blanco: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--negro); color: var(--blanco); overflow-x: hidden; }
+
+        /* HEADER */
+        header {
+            position: fixed; top: 0; width: 100%; height: 80px; padding: 0 5%;
+            background: rgba(0, 0, 0, 0.85); backdrop-filter: blur(12px);
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .logo-box { display: flex; align-items: center; gap: 12px; }
+        .logo-box img { height: 50px; border-radius: 4px; border: 1px solid var(--dorado); }
+        .logo-box span { font-family: 'Cinzel', serif; color: var(--dorado); font-size: 1.4rem; letter-spacing: 3px; font-weight: 700; }
+
+        nav ul { display: flex; list-style: none; gap: 25px; align-items: center; }
+        nav a { color: var(--blanco); text-decoration: none; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
+
+        .menu-toggle { display: none; color: var(--dorado); font-size: 1.5rem; cursor: pointer; }
+
+        /* HERO SECTION CON IMAGEN DE FONDO */
+        .hero {
+            height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center;
+            /* Imagen de joyería de alta calidad para el Hero */
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=2000'); 
+            background-size: cover; background-position: center; padding: 20px;
+        }
+        .hero-content h1 { font-family: 'Cinzel', serif; font-size: clamp(2.5rem, 8vw, 5rem); color: var(--dorado); margin-bottom: 15px; }
+        .hero-content p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 35px; color: #eee; font-weight: 300; }
+
+        .btn-gold {
+            background: linear-gradient(45deg, var(--dorado), var(--dorado-luz));
+            color: #000; padding: 16px 45px; text-decoration: none; font-weight: 700;
+            border-radius: 4px; text-transform: uppercase; letter-spacing: 2px; transition: 0.4s;
+        }
+
+        /* PRODUCTOS */
+        .productos { padding: 100px 5%; background-color: var(--negro); }
+        .productos h2 { font-family: 'Cinzel', serif; text-align: center; color: var(--dorado); margin-bottom: 50px; font-size: 2.5rem; }
+        
+        .grid-productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: var(--gris-lujo); border: 1px solid #222; border-radius: 8px; overflow: hidden; transition: 0.4s; text-align: center; }
+        .card:hover { transform: translateY(-10px); border-color: var(--dorado); }
+        .card img { width: 100%; height: 350px; object-fit: cover; }
+        .card-info { padding: 25px; }
+        .card-info h3 { font-family: 'Cinzel', serif; color: var(--dorado); margin-bottom: 12px; }
+
+        /* CONTACTO DUAL FIJO */
+        .contact-bar {
+            position: fixed; bottom: 25px; left: 50%; transform: translateX(-50%);
+            display: flex; gap: 15px; z-index: 2000; width: 90%; max-width: 450px;
+        }
+        .action-btn {
+            flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 15px; border-radius: 50px; text-decoration: none; color: white;
+            font-weight: 600; box-shadow: 0 10px 25px rgba(0,0,0,0.5); transition: 0.3s;
+        }
+        .btn-wsp { background-color: #25d366; }
+        .btn-tel { background-color: #222; border: 1px solid var(--dorado); }
+
+        footer { padding: 60px 5% 140px; text-align: center; background: #050505; }
+
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+            nav ul {
+                display: none; flex-direction: column; position: absolute;
+                top: 80px; left: 0; width: 100%; background: rgba(10, 10, 10, 0.98);
+                padding: 40px 0; border-bottom: 2px solid var(--dorado);
+            }
+            nav ul.active { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-box">
+            <img src="images/assbel_logo.svg" alt="Logo" onerror="this.src='https://cdn-icons-png.flaticon.com/512/614/614131.png'">
+            <span>-</span>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars" id="menu-icon"></i></div>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Colección</a></li>
+                <li><a href="tel:+51992870423">Llamar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>ELEGANCIA ETERNA</h1>
+            <p>Piezas exclusivas que capturan tu brillo propio.</p>
+            <a href="#productos" class="btn-gold">Ver Colección</a>
+        </div>
+    </section>
+
+    <section class="productos" id="productos">
+        <h2>Lo más destacado</h2>
+        <div class="grid-productos">
+            <div class="card">
+                <img src="images/assbel_5.jpg" alt="Anillo">
+                <div class="card-info">
+                    <h3>Anillos Oro 18K</h3>
+                    <p>Diseños artesanales de alta gama.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/assbel_1.jpg"" alt="Collar">
+                <div class="card-info">
+                    <h3>Collares Finos</h3>
+                    <p>Sofisticación en cada detalle.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/assbel_6.jpg"" alt="Set">
+                <div class="card-info">
+                    <h3>Sets de Joyas</h3>
+                    <p>El regalo perfecto para ella.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-bar">
+        <a href="https://wa.me/51999888777" class="action-btn btn-wsp" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="tel:+51992870423" class="action-btn btn-tel">
+            <i class="fas fa-phone"></i> Llamar
+        </a>
+    </div>
+
+    <footer>
+        <p>ASSBEL JOYAS & ACCESORIOS</p>
+        <p style="font-size: 0.7rem; color: #444; margin-top: 15px;">&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const list = document.getElementById('nav-list');
+            list.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta property="og:type" content="ASSBEL">
+<meta property="og:url" content="https://www.assbel.netlify.app/">
+<meta property="og:title" content="Joyas y accesorios para hombres">
+<meta property="og:description" content="Joyas y accesorios para hombre y mujer que desean llevar su propio look, marcando la diferencia.">
+<meta property="og:image" content="https://www.assbel.netlify.app/images/assbel_redes2026.jpg">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSBEL | Joyería & Accesorios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --dorado: #d4af37;
+            --negro: #0a0a0a;
+            --gris-lujo: #1c1c1c;
+            --blanco: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--negro); color: var(--blanco); }
+
+        /* HEADER */
+        header {
+            position: fixed; top: 0; width: 100%; padding: 10px 5%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(10px);
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+            height: 80px;
+        }
+        .logo-box { display: flex; align-items: center; gap: 12px; }
+        .logo-box img { height: 50px; border-radius: 4px; border: 1px solid var(--dorado); }
+        .logo-box span { font-family: 'Cinzel', serif; color: var(--dorado); font-size: 1.4rem; letter-spacing: 3px; font-weight: 700; }
+
+        nav ul { display: flex; list-style: none; gap: 25px; align-items: center; }
+        nav a { color: var(--blanco); text-decoration: none; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--dorado); }
+
+        .menu-toggle { display: none; color: var(--dorado); font-size: 1.5rem; cursor: pointer; }
+
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+            nav ul {
+                display: none; flex-direction: column; position: absolute;
+                top: 80px; left: 0; width: 100%; background: rgba(10, 10, 10, 0.98);
+                padding: 30px; border-bottom: 2px solid var(--dorado); text-align: center;
+            }
+            nav ul.active { display: flex; }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('assbel1.jpg');
+            background-size: cover; background-position: center; padding: 20px;
+        }
+        .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(2.2rem, 7vw, 4.5rem); color: var(--dorado); margin-bottom: 15px; }
+
+        /* PRODUCTOS */
+        .productos { padding: 60px 5%; }
+        .productos h2 { font-family: 'Cinzel', serif; text-align: center; color: var(--dorado); margin-bottom: 40px; font-size: 2.5rem; }
+        
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .producto-card {
+            background: var(--gris-lujo);
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .producto-card:hover { transform: translateY(-10px); border-color: var(--dorado); }
+        .producto-card img { width: 100%; height: 320px; object-fit: cover; }
+        .producto-info { padding: 20px; }
+        .producto-info h3 { font-family: 'Cinzel', serif; color: var(--dorado); margin-bottom: 10px; }
+        .producto-info p { font-size: 0.9rem; color: #bbb; margin-bottom: 15px; }
+
+        /* CONTACT BAR DUAL */
+        .contact-bar {
+            position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+            display: flex; gap: 10px; z-index: 2000; width: 95%; max-width: 500px;
+        }
+        .action-btn {
+            flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 14px; border-radius: 8px; text-decoration: none; color: white;
+            font-weight: 600; box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+        }
+        .btn-wsp { background-color: #25d366; }
+        .btn-tel { background-color: #333; border: 1px solid var(--dorado); }
+
+        footer { padding: 40px 5% 120px; text-align: center; background: #000; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-box">
+            <img src="assbel1.jpg" alt="Logo" onerror="this.style.display='none'">
+            <span>ASSBEL</span>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars" id="menu-icon"></i></div>
+        <nav><ul id="nav-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Colección</a></li>
+            <li><a href="tel:+51999888777">Llamar</a></li>
+        </ul></nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div>
+            <h1>BRÍLLO ÚNICO</h1>
+            <p>Joyas exclusivas inspiradas en tu elegancia.</p>
+        </div>
+    </section>
+
+    <section class="productos" id="productos">
+        <h2>Nuestra Colección</h2>
+        <div class="grid-productos">
+            <div class="producto-card">
+                <img src="images/assbel_1.jpg" alt="Anillo de Compromiso">
+                <div class="producto-info">
+                    <h3>Anillos de Compromiso</h3>
+                    <p>Oro de 18k y piedras preciosas certificadas.</p>
+                    <a href="https://wa.me/51999888777" class="btn-tel" style="display:inline-block; padding: 10px 20px; text-decoration: none; color: var(--dorado); border-radius: 4px;">Consultar</a>
+                </div>
+            </div>
+            <div class="producto-card">
+                <img src="images/assbel_2.jpg" alt="Collares">
+                <div class="producto-info">
+                    <h3>Collares y Cadenas</h3>
+                    <p>Diseños finos para resaltar tu sofisticación.</p>
+                    <a href="https://wa.me/51999888777" class="btn-tel" style="display:inline-block; padding: 10px 20px; text-decoration: none; color: var(--dorado); border-radius: 4px;">Consultar</a>
+                </div>
+            </div>
+            <div class="producto-card">
+                <img src="images/assbel_4.jpg" alt="Sets de Joyería">
+                <div class="producto-info">
+                    <h3>Sets Exclusivos</h3>
+                    <p>Combinaciones perfectas para momentos inolvidables.</p>
+                    <a href="https://wa.me/51999888777" class="btn-tel" style="display:inline-block; padding: 10px 20px; text-decoration: none; color: var(--dorado); border-radius: 4px;">Consultar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-bar">
+        <a href="https://wa.me/51999888777" class="action-btn btn-wsp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="tel:+51999888777" class="action-btn btn-tel"><i class="fas fa-phone"></i> Llamar</a>
+    </div>
+
+    <footer>
+        <p>ASSBEL JOYAS & ACCESORIOS</p>
+        <p style="font-size: 0.7rem; color: #444; margin-top: 10px;">&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-list');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
